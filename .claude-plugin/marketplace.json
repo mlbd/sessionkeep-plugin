@@ -1,0 +1,13 @@
+{
+  "name": "sessionkeep",
+  "owner": { "name": "SessionKeep" },
+  "metadata": { "description": "SessionKeep: local memory of your Claude Code sessions" },
+  "plugins": [
+    {
+      "name": "sessionkeep",
+      "source": "./plugins/sessionkeep",
+      "description": "Keeps what you and Claude said in your registered projects on your own computer, so later sessions can search it, resume from it and follow your standing instructions.",
+      "version": "0.17.5"
+    }
+  ]
+}

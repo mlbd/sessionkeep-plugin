@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "sessionkeep": {
+      "args": [
+        "mcp"
+      ],
+      "command": "${CLAUDE_PLUGIN_ROOT}/bin/sessionkeep"
+    }
+  }
+}
